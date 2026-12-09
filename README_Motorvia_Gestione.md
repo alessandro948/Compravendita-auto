@@ -181,19 +181,6 @@ prezzi.
                                       presente.
   -----------------------------------------------------------------------
 
-## 9. Riassunto per l'esposizione orale
-
-> La sezione Gestione serve ad amministrare il funzionamento del sito
-> Motorvia. È divisa in tre schede: Annunci, Richieste e Vendite. Nella
-> scheda Annunci posso controllare gli annunci, filtrarli, approvarli,
-> segnarli come venduti oppure eliminarli. Nella scheda Richieste posso
-> leggere i messaggi degli utenti e cambiare il loro stato da nuova a
-> gestita. Nella scheda Vendite posso vedere il numero di auto vendute,
-> gli incassi, il prezzo medio e un grafico degli ultimi sei mesi. La
-> funzione più importante è `aggiornaGestione()`, perché recupera i dati
-> dal `localStorage` e aggiorna tutte le parti della pagina. Per
-> elaborare i dati il programma usa metodi JavaScript come `filter()`,
-> `find()`, `reduce()` e `map()`.
 
 ## 10. Nota tecnica sul progetto
 
